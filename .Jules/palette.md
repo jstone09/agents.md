@@ -1,0 +1,3 @@
+## 2024-05-24 - Dynamic ARIA and Native Tooltips on Icon-Only Buttons
+**Learning:** For icon-only interactive elements, setting a static `aria-label` isn't enough when the action has multiple states (like copying). Changing the `aria-label` dynamically based on state (`"Copied to clipboard"` vs `"Copy to clipboard"`) provides crucial feedback to screen reader users. Combining this with a dynamic native `title` provides a low-overhead visual tooltip, and `focus-visible` styling ensures the element is accessible to keyboard navigation.
+**Action:** When implementing an icon-only button with states (like copy buttons or toggles), always consider updating both `aria-label` and `title` dynamically based on state, and verify `focus-visible` styles are present.

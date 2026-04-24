@@ -148,10 +148,11 @@ export default function CodeExample({
       <div className="relative">
         <button
           onClick={copyToClipboard}
-          className={`absolute right-3 p-2 rounded-md bg-transparent text-gray-800 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors z-10 cursor-pointer ${
+          title={copied ? "Copied!" : "Copy to clipboard"}
+          className={`absolute right-3 p-2 rounded-md bg-transparent text-gray-800 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gray-400 dark:focus-visible:ring-gray-500 transition-colors z-10 cursor-pointer ${
             centerVertically ? "top-1/2 -translate-y-1/2" : "top-3"
           }`}
-          aria-label="Copy to clipboard"
+          aria-label={copied ? "Copied to clipboard" : "Copy to clipboard"}
         >
           {copied ? (
             <svg
