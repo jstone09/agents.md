@@ -1,5 +1,3 @@
-import React from "react";
-
 export default function UserIcon({ className = "w-6 h-6 flex-shrink-0" }) {
   return (
     <svg

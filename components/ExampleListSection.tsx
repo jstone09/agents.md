@@ -1,5 +1,3 @@
-import React from "react";
-
 // GitHub language colors for badge backgrounds
 const LANG_BG_COLORS: Record<string, string> = {
   "TypeScript": "#3178c6",

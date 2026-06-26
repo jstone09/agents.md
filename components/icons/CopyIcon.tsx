@@ -1,5 +1,3 @@
-import React from "react";
-
 export default function CopyIcon({ className = "w-4 h-4 flex-shrink-0" }) {
   return (
     <svg

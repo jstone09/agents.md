@@ -1,5 +1,4 @@
 import Section from "@/components/Section";
-import React from "react";
 
 export default function HowToUseSection() {
   const steps = [

@@ -1,5 +1,4 @@
 import Section from "@/components/Section";
-import React from "react";
 import ClipboardIcon from "@/components/icons/ClipboardIcon";
 import UserIcon from "@/components/icons/UserIcon";
 import LinkIcon from "@/components/icons/LinkIcon";
