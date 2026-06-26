@@ -1,6 +1,6 @@
-import React from "react";
+import { type PropsWithChildren } from "react";
 
-export type SectionProps = React.PropsWithChildren<{
+export type SectionProps = PropsWithChildren<{
   id?: string;
   className?: string;
   title: string;
@@ -13,6 +13,10 @@ export type SectionProps = React.PropsWithChildren<{
    * e.g. "max-w-4xl".  Defaults to "max-w-6xl".
    */
   maxWidthClass?: string;
+  /**
+   * Test ID for component querying
+   */
+  "data-testid"?: string;
 }>;
 
 export default function Section({
@@ -22,11 +26,12 @@ export default function Section({
   children,
   center = false,
   maxWidthClass = "max-w-6xl",
+  "data-testid": dataTestId,
 }: SectionProps) {
   const containerClasses = `${maxWidthClass} mx-auto flex flex-col gap-6`;
 
   return (
-    <section id={id} className={className + " px-6"}>
+    <section id={id} className={className + " px-6"} data-testid={dataTestId}>
       <div className={containerClasses}>
         <h2
           className={`text-3xl font-semibold tracking-tight ${center ? "mx-auto text-center" : ""}`}
