@@ -7,7 +7,7 @@ export default function Footer() {
         Copyright © AGENTS.md a Series of LF Projects, LLC
         <br />
         For web site terms of use, trademark policy and other project policies please see{" "}
-        <a href="https://lfprojects.org" target="_blank" className="underline hover:no-underline">
+        <a href="https://lfprojects.org" target="_blank" rel="noopener noreferrer" className="underline hover:no-underline">
           https://lfprojects.org
         </a>
         .
