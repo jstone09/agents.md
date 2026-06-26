@@ -143,6 +143,8 @@ export default function CodeExample({
     }
   };
 
+  const parsedMarkdown = React.useMemo(() => parseMarkdown(md), [md]);
+
   const content = (
     <>
       <div className="relative">
@@ -183,7 +185,7 @@ export default function CodeExample({
           } border border-gray-200 dark:border-gray-700 shadow-sm`}
         >
           <code>
-            {parseMarkdown(md)}
+            {parsedMarkdown}
           </code>
         </pre>
       </div>
