@@ -4,6 +4,10 @@ import ClipboardIcon from "@/components/icons/ClipboardIcon";
 import UserIcon from "@/components/icons/UserIcon";
 import LinkIcon from "@/components/icons/LinkIcon";
 
+/**
+ * WhySection component displays the reasoning behind the AGENTS.md file.
+ * It highlights the differences between README.md (for humans) and AGENTS.md (for agents).
+ */
 export default function WhySection() {
   return (
     <Section
@@ -14,11 +18,11 @@ export default function WhySection() {
       maxWidthClass="max-w-3xl"
     >
       <div className="space-y-4">
-        <p className="mb-4">
+        <p className="mb-4" data-testid="human-intro">
           README.md files are for humans: quick starts, project descriptions,
           and contribution guidelines.
         </p>
-        <p className="mb-4">
+        <p className="mb-4" data-testid="agent-intro">
           AGENTS.md complements this by containing the extra, sometimes detailed
           context coding agents need: build steps, tests, and conventions that
           might clutter a README or aren&rsquo;t relevant to human contributors.
@@ -28,7 +32,7 @@ export default function WhySection() {
           <div className="flex items-center gap-3">
             <ClipboardIcon />
             <p>
-              <span className="font-semibold block">
+              <span className="font-semibold block" data-testid="value-prop-1">
                 Give agents a clear, predictable place for instructions.
               </span>
             </p>
@@ -37,7 +41,7 @@ export default function WhySection() {
           <div className="flex items-center gap-3">
             <UserIcon />
             <p>
-              <span className="font-semibold block">
+              <span className="font-semibold block" data-testid="value-prop-2">
                 Keep READMEs concise and focused on human contributors.
               </span>
             </p>
@@ -46,14 +50,14 @@ export default function WhySection() {
           <div className="flex items-center gap-3">
             <LinkIcon />
             <p>
-              <span className="font-semibold block">
+              <span className="font-semibold block" data-testid="value-prop-3">
                 Provide precise, agent-focused guidance that complements
                 existing README and docs.
               </span>
             </p>
           </div>
         </div>
-        <p>
+        <p data-testid="outro">
           Rather than introducing another proprietary file, we chose a name and
           format that could work for anyone. If you&rsquo;re building or using
           coding agents and find this helpful, feel free to adopt it.
