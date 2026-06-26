@@ -1,5 +1,4 @@
-import React from "react";
-import ClipboardIcon from "./icons/ClipboardIcon";
+import { useState, type ReactNode } from "react";
 import CopyIcon from "./icons/CopyIcon";
 
 interface CodeExampleProps {
@@ -63,9 +62,9 @@ name>"\`.
 /**
  * Very lightly highlight the Markdown without fully parsing it.
  */
-function parseMarkdown(md: string): React.ReactNode[] {
+function parseMarkdown(md: string): ReactNode[] {
   const lines = md.split("\n");
-  const elements: React.ReactNode[] = [];
+  const elements: ReactNode[] = [];
 
   for (let i = 0; i < lines.length; i++) {
     const line = lines[i];
@@ -103,7 +102,7 @@ function parseMarkdown(md: string): React.ReactNode[] {
 /**
  * Render a line with inline code highlighting
  */
-function renderLineWithInlineCode(line: string): React.ReactNode {
+function renderLineWithInlineCode(line: string): ReactNode {
   const parts = line.split(/(`[^`]+`)/g);
 
   return parts.map((part, index) => {
@@ -131,7 +130,7 @@ export default function CodeExample({
   centerVertically = false,
 }: CodeExampleProps) {
   const md = code ?? EXAMPLE_AGENTS_MD;
-  const [copied, setCopied] = React.useState(false);
+  const [copied, setCopied] = useState(false);
 
   const copyToClipboard = async () => {
     try {
