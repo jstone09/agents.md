@@ -63,7 +63,7 @@ name>"\`.
 /**
  * Very lightly highlight the Markdown without fully parsing it.
  */
-function parseMarkdown(md: string): React.ReactNode[] {
+export function parseMarkdown(md: string): React.ReactNode[] {
   const lines = md.split("\n");
   const elements: React.ReactNode[] = [];
 
