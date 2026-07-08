@@ -6,7 +6,8 @@
     "dev": "next dev --turbopack",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "test": "playwright test -c playwright-ct.config.ts"
   },
   "dependencies": {
     "@tailwindcss/postcss": "4.1.11",
@@ -17,11 +18,15 @@
     "tailwindcss": "4.1.11"
   },
   "devDependencies": {
+    "@playwright/experimental-ct-react": "^1.61.1",
+    "@playwright/test": "^1.61.1",
     "@svgr/webpack": "^8.1.0",
+    "@tailwindcss/vite": "^4.3.2",
     "@types/node": "20",
     "@types/react": "19",
     "@types/react-dom": "19",
-    "typescript": "5"
+    "typescript": "5",
+    "vite": "^6.4.3"
   },
   "packageManager": "pnpm@9.15.1+sha256.9e534e70afef06374f6126b44bda5760947135ce16a30aef1010e965fb7e3e3e"
 }
